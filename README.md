@@ -1,8 +1,8 @@
 # Campus Mart Assistant
 
-- Name: Rakshanda Ijaz
-- Roll number: YOUR ROLL NUMBER
-- Class: YOUR CLASS
+- Name: Hammad Ahmed
+- Roll number: B-28400
+- Class: HCCDA_AI/Batch-02
 
 An AI agent that answers store-policy questions with RAG (`search_policy`) and
 stock or price questions with an MCP tool (`check_stock`). If neither has the
